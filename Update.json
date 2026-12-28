@@ -1,8 +1,8 @@
 {
-    "Version":  "1.7.3.3",
+    "Version":  "1.7.3.4",
     "updateInfoUrl":  "https://raw.githubusercontent.com/1122222asdn/Update.json/main/Update.html",
-    "downloadUrl":  "https://github.com/1122222asdn/Update.json/releases/latest/download/DanTaLauncher-1.7.3.3.zip",
-    "sha256":  "a7134497e3c1c850a8ae318f8c6b904aba889edde3018a6c07665c608701e7cb",
+    "downloadUrl":  "https://github.com/1122222asdn/Update.json/releases/latest/download/DanTaLauncher-1.7.3.4.zip",
+    "sha256":  "ee0e4d2dff85ec410fd9407a034bbf477c3a0e72469a69a570e1017bce537f3b",
     "PreReleaseVersion":  "",
     "PreReleaseUpdateInfoUrl":  "",
     "preReleaseDownloadUrl":  "",
